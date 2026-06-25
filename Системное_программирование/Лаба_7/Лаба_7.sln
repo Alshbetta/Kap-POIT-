@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.33627.172
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Лаба_7", "Лаба_7.csproj", "{7FECE571-33D5-47A3-A975-C7BB517A84FE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VectorLib", "..\VectorLib\VectorLib.csproj", "{8BCED55F-778E-4D5A-972C-2BD4635CB126}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7FECE571-33D5-47A3-A975-C7BB517A84FE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7FECE571-33D5-47A3-A975-C7BB517A84FE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7FECE571-33D5-47A3-A975-C7BB517A84FE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7FECE571-33D5-47A3-A975-C7BB517A84FE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8BCED55F-778E-4D5A-972C-2BD4635CB126}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8BCED55F-778E-4D5A-972C-2BD4635CB126}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8BCED55F-778E-4D5A-972C-2BD4635CB126}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8BCED55F-778E-4D5A-972C-2BD4635CB126}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {435E6168-7CA4-4CEE-AB7B-B6CB84880764}
+	EndGlobalSection
+EndGlobal

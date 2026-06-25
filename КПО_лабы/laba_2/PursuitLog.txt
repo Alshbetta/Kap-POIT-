@@ -1,0 +1,9 @@
+Cat and Mouse
+
+Cat Mouse  Distance
+-------------------
+-------------------
+Distance traveled:   Mouse     Cat
+                         0       9
+
+Mouse caught at: 10

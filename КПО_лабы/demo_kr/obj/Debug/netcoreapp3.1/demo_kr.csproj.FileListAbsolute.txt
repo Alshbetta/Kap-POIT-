@@ -1,0 +1,14 @@
+D:\КПО_лабы\demo_kr\bin\Debug\netcoreapp3.1\demo_kr.exe
+D:\КПО_лабы\demo_kr\bin\Debug\netcoreapp3.1\demo_kr.deps.json
+D:\КПО_лабы\demo_kr\bin\Debug\netcoreapp3.1\demo_kr.runtimeconfig.json
+D:\КПО_лабы\demo_kr\bin\Debug\netcoreapp3.1\demo_kr.runtimeconfig.dev.json
+D:\КПО_лабы\demo_kr\bin\Debug\netcoreapp3.1\demo_kr.dll
+D:\КПО_лабы\demo_kr\bin\Debug\netcoreapp3.1\demo_kr.pdb
+D:\КПО_лабы\demo_kr\obj\Debug\netcoreapp3.1\demo_kr.csproj.AssemblyReference.cache
+D:\КПО_лабы\demo_kr\obj\Debug\netcoreapp3.1\demo_kr.GeneratedMSBuildEditorConfig.editorconfig
+D:\КПО_лабы\demo_kr\obj\Debug\netcoreapp3.1\demo_kr.AssemblyInfoInputs.cache
+D:\КПО_лабы\demo_kr\obj\Debug\netcoreapp3.1\demo_kr.AssemblyInfo.cs
+D:\КПО_лабы\demo_kr\obj\Debug\netcoreapp3.1\demo_kr.csproj.CoreCompileInputs.cache
+D:\КПО_лабы\demo_kr\obj\Debug\netcoreapp3.1\demo_kr.dll
+D:\КПО_лабы\demo_kr\obj\Debug\netcoreapp3.1\demo_kr.pdb
+D:\КПО_лабы\demo_kr\obj\Debug\netcoreapp3.1\demo_kr.genruntimeconfig.cache

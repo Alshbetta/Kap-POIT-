@@ -1,0 +1,14 @@
+D:\КПО_лабы\пробный\bin\Debug\netcoreapp3.1\пробный.exe
+D:\КПО_лабы\пробный\bin\Debug\netcoreapp3.1\пробный.deps.json
+D:\КПО_лабы\пробный\bin\Debug\netcoreapp3.1\пробный.runtimeconfig.json
+D:\КПО_лабы\пробный\bin\Debug\netcoreapp3.1\пробный.runtimeconfig.dev.json
+D:\КПО_лабы\пробный\bin\Debug\netcoreapp3.1\пробный.dll
+D:\КПО_лабы\пробный\bin\Debug\netcoreapp3.1\пробный.pdb
+D:\КПО_лабы\пробный\obj\Debug\netcoreapp3.1\пробный.csproj.AssemblyReference.cache
+D:\КПО_лабы\пробный\obj\Debug\netcoreapp3.1\пробный.GeneratedMSBuildEditorConfig.editorconfig
+D:\КПО_лабы\пробный\obj\Debug\netcoreapp3.1\пробный.AssemblyInfoInputs.cache
+D:\КПО_лабы\пробный\obj\Debug\netcoreapp3.1\пробный.AssemblyInfo.cs
+D:\КПО_лабы\пробный\obj\Debug\netcoreapp3.1\пробный.csproj.CoreCompileInputs.cache
+D:\КПО_лабы\пробный\obj\Debug\netcoreapp3.1\пробный.dll
+D:\КПО_лабы\пробный\obj\Debug\netcoreapp3.1\пробный.pdb
+D:\КПО_лабы\пробный\obj\Debug\netcoreapp3.1\пробный.genruntimeconfig.cache

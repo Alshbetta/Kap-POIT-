@@ -1,0 +1,14 @@
+D:\КПО_лабы\пример_класса_3_сем\bin\Debug\netcoreapp3.1\пример_класса_3_сем.exe
+D:\КПО_лабы\пример_класса_3_сем\bin\Debug\netcoreapp3.1\пример_класса_3_сем.deps.json
+D:\КПО_лабы\пример_класса_3_сем\bin\Debug\netcoreapp3.1\пример_класса_3_сем.runtimeconfig.json
+D:\КПО_лабы\пример_класса_3_сем\bin\Debug\netcoreapp3.1\пример_класса_3_сем.runtimeconfig.dev.json
+D:\КПО_лабы\пример_класса_3_сем\bin\Debug\netcoreapp3.1\пример_класса_3_сем.dll
+D:\КПО_лабы\пример_класса_3_сем\bin\Debug\netcoreapp3.1\пример_класса_3_сем.pdb
+D:\КПО_лабы\пример_класса_3_сем\obj\Debug\netcoreapp3.1\пример_класса_3_сем.csproj.AssemblyReference.cache
+D:\КПО_лабы\пример_класса_3_сем\obj\Debug\netcoreapp3.1\пример_класса_3_сем.GeneratedMSBuildEditorConfig.editorconfig
+D:\КПО_лабы\пример_класса_3_сем\obj\Debug\netcoreapp3.1\пример_класса_3_сем.AssemblyInfoInputs.cache
+D:\КПО_лабы\пример_класса_3_сем\obj\Debug\netcoreapp3.1\пример_класса_3_сем.AssemblyInfo.cs
+D:\КПО_лабы\пример_класса_3_сем\obj\Debug\netcoreapp3.1\пример_класса_3_сем.csproj.CoreCompileInputs.cache
+D:\КПО_лабы\пример_класса_3_сем\obj\Debug\netcoreapp3.1\пример_класса_3_сем.dll
+D:\КПО_лабы\пример_класса_3_сем\obj\Debug\netcoreapp3.1\пример_класса_3_сем.pdb
+D:\КПО_лабы\пример_класса_3_сем\obj\Debug\netcoreapp3.1\пример_класса_3_сем.genruntimeconfig.cache

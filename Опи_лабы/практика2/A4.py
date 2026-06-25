@@ -1,0 +1,8 @@
+print('Введите первое число от 1 до 1000')
+x = int(input())
+print('Введите второе число от 1 до 1000')
+b = int(input())
+if x > b: print(x)
+if b > x: print(b)
+if x == b: print('Числа равны')
+input('press "F" for exit')

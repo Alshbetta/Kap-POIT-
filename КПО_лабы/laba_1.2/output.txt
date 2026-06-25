@@ -1,0 +1,12 @@
+Programmer: Vika Grigut
+
+ABC 1234-->ABC 1235 
+XYZ 9999-->XZA 0000 
+XYZ 9980-->XYZ 9981 
+BZZ 9999-->CAA 0000 
+ZZZ 9999-->The last one
+PQR 9999-->PQS 0000 
+AAA 0001-->AAA 0002 
+ASD 1234-->ASD 1235 
+
+Number of plates processed: 8

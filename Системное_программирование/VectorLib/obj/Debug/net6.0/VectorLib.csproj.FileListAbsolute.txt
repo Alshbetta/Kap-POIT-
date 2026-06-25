@@ -1,0 +1,12 @@
+D:\Универ\системное_программирование\VectorLib\bin\Debug\net6.0\VectorLib.deps.json
+D:\Универ\системное_программирование\VectorLib\bin\Debug\net6.0\VectorLib.dll
+D:\Универ\системное_программирование\VectorLib\bin\Debug\net6.0\VectorLib.pdb
+D:\Универ\системное_программирование\VectorLib\obj\Debug\net6.0\VectorLib.csproj.AssemblyReference.cache
+D:\Универ\системное_программирование\VectorLib\obj\Debug\net6.0\VectorLib.GeneratedMSBuildEditorConfig.editorconfig
+D:\Универ\системное_программирование\VectorLib\obj\Debug\net6.0\VectorLib.AssemblyInfoInputs.cache
+D:\Универ\системное_программирование\VectorLib\obj\Debug\net6.0\VectorLib.AssemblyInfo.cs
+D:\Универ\системное_программирование\VectorLib\obj\Debug\net6.0\VectorLib.csproj.CoreCompileInputs.cache
+D:\Универ\системное_программирование\VectorLib\obj\Debug\net6.0\VectorLib.dll
+D:\Универ\системное_программирование\VectorLib\obj\Debug\net6.0\refint\VectorLib.dll
+D:\Универ\системное_программирование\VectorLib\obj\Debug\net6.0\VectorLib.pdb
+D:\Универ\системное_программирование\VectorLib\obj\Debug\net6.0\ref\VectorLib.dll

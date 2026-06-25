@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v6.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v6.0": {
+      "Лаба_7/1.0.0": {
+        "dependencies": {
+          "VectorLib": "1.0.0"
+        },
+        "runtime": {
+          "Лаба_7.dll": {}
+        }
+      },
+      "VectorLib/1.0.0": {
+        "runtime": {
+          "VectorLib.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Лаба_7/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "VectorLib/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

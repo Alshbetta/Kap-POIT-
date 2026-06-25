@@ -1,0 +1,14 @@
+D:\КПО_лабы\laba_1.1\bin\Debug\netcoreapp3.1\laba_1.1.exe
+D:\КПО_лабы\laba_1.1\bin\Debug\netcoreapp3.1\laba_1.1.deps.json
+D:\КПО_лабы\laba_1.1\bin\Debug\netcoreapp3.1\laba_1.1.runtimeconfig.json
+D:\КПО_лабы\laba_1.1\bin\Debug\netcoreapp3.1\laba_1.1.runtimeconfig.dev.json
+D:\КПО_лабы\laba_1.1\bin\Debug\netcoreapp3.1\laba_1.1.dll
+D:\КПО_лабы\laba_1.1\bin\Debug\netcoreapp3.1\laba_1.1.pdb
+D:\КПО_лабы\laba_1.1\obj\Debug\netcoreapp3.1\laba_1.1.csproj.AssemblyReference.cache
+D:\КПО_лабы\laba_1.1\obj\Debug\netcoreapp3.1\laba_1.1.GeneratedMSBuildEditorConfig.editorconfig
+D:\КПО_лабы\laba_1.1\obj\Debug\netcoreapp3.1\laba_1.1.AssemblyInfoInputs.cache
+D:\КПО_лабы\laba_1.1\obj\Debug\netcoreapp3.1\laba_1.1.AssemblyInfo.cs
+D:\КПО_лабы\laba_1.1\obj\Debug\netcoreapp3.1\laba_1.1.csproj.CoreCompileInputs.cache
+D:\КПО_лабы\laba_1.1\obj\Debug\netcoreapp3.1\laba_1.1.dll
+D:\КПО_лабы\laba_1.1\obj\Debug\netcoreapp3.1\laba_1.1.pdb
+D:\КПО_лабы\laba_1.1\obj\Debug\netcoreapp3.1\laba_1.1.genruntimeconfig.cache
